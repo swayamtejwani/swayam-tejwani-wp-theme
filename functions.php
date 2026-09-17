@@ -60,7 +60,7 @@ function st_theme_enqueue_assets() {
 		'st-shared',
 		$theme_uri . '/css/shared.css',
 		array(),
-		ST_THEME_VERSION
+		filemtime( get_template_directory() . '/css/shared.css' )
 	);
 
 	wp_add_inline_style(

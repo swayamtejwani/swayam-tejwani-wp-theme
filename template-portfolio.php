@@ -28,7 +28,10 @@ get_header();
 <div class="grid grid-cols-1 md:grid-cols-2 gap-12" id="portfolio-grid">
 <div class="project-card group">
 <div class="bg-surface-container-highest rounded-xl overflow-hidden aspect-[16/10] mb-8 transition-all duration-500 scale-100 group-hover:scale-[1.01] shadow-none">
+<a class="portfolio-thumbnail" href="https://quantra.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Quantra website">
 <img alt="Quantra website homepage screenshot" class="w-full h-full object-cover" src="<?php echo esc_url( get_template_directory_uri() . '/images/quantra-homepage.webp' ); ?>"/>
+<span class="portfolio-thumbnail__overlay" aria-hidden="true"><span class="portfolio-thumbnail__icon material-symbols-outlined" data-icon="link">link</span><span class="portfolio-thumbnail__label">Visit website</span></span>
+</a>
 </div>
 <div class="flex flex-wrap gap-2 mb-4">
 <span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">WordPress</span>
@@ -40,7 +43,10 @@ get_header();
 </div>
 <div class="project-card group mt-12 md:mt-24">
 <div class="bg-surface-container-highest rounded-xl overflow-hidden aspect-[16/10] mb-8 transition-all duration-500 scale-100 group-hover:scale-[1.01] shadow-none">
+<a class="portfolio-thumbnail" href="https://www.greshamschophouse.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Gresham&#39;s Chop House website">
 <img alt="Gresham's Chop House website homepage screenshot" class="w-full h-full object-cover" src="<?php echo esc_url( get_template_directory_uri() . '/images/greshams-chophouse-homepage.webp' ); ?>"/>
+<span class="portfolio-thumbnail__overlay" aria-hidden="true"><span class="portfolio-thumbnail__icon material-symbols-outlined" data-icon="link">link</span><span class="portfolio-thumbnail__label">Visit website</span></span>
+</a>
 </div>
 <div class="flex flex-wrap gap-2 mb-4">
 <span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">WordPress</span>
@@ -53,7 +59,10 @@ get_header();
 </div>
 <div class="project-card group">
 <div class="bg-surface-container-highest rounded-xl overflow-hidden aspect-[16/10] mb-8 transition-all duration-500 scale-100 group-hover:scale-[1.01] shadow-none">
+<a class="portfolio-thumbnail" href="https://lilacservices.com.au/" target="_blank" rel="noopener noreferrer" aria-label="Visit Lilac Services website">
 <img alt="Lilac Services website homepage screenshot" class="w-full h-full object-cover" src="<?php echo esc_url( get_template_directory_uri() . '/images/lilac-services-homepage.webp' ); ?>"/>
+<span class="portfolio-thumbnail__overlay" aria-hidden="true"><span class="portfolio-thumbnail__icon material-symbols-outlined" data-icon="link">link</span><span class="portfolio-thumbnail__label">Visit website</span></span>
+</a>
 </div>
 <div class="flex flex-wrap gap-2 mb-4">
 <span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">WordPress</span>
@@ -65,7 +74,10 @@ get_header();
 </div>
 <div class="project-card group mt-12 md:mt-24">
 <div class="bg-surface-container-highest rounded-xl overflow-hidden aspect-[16/10] mb-8 transition-all duration-500 scale-100 group-hover:scale-[1.01] shadow-none">
+<a class="portfolio-thumbnail" href="https://www.sensationalchemy.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Sensation Alchemy website">
 <img alt="Sensation Alchemy website homepage screenshot" class="w-full h-full object-cover" src="<?php echo esc_url( get_template_directory_uri() . '/images/sensation-alchemy-homepage.webp' ); ?>"/>
+<span class="portfolio-thumbnail__overlay" aria-hidden="true"><span class="portfolio-thumbnail__icon material-symbols-outlined" data-icon="link">link</span><span class="portfolio-thumbnail__label">Visit website</span></span>
+</a>
 </div>
 <div class="flex flex-wrap gap-2 mb-4">
 <span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">WordPress</span>
@@ -77,7 +89,10 @@ get_header();
 </div>
 <div class="project-card group">
 <div class="bg-surface-container-highest rounded-xl overflow-hidden aspect-[16/10] mb-8 transition-all duration-500 scale-100 group-hover:scale-[1.01] shadow-none">
+<a class="portfolio-thumbnail" href="https://iaafl.info/" target="_blank" rel="noopener noreferrer" aria-label="Visit IAAFL website">
 <img alt="IAAFL website homepage screenshot" class="w-full h-full object-cover" src="<?php echo esc_url( get_template_directory_uri() . '/images/iaafl-homepage.webp' ); ?>"/>
+<span class="portfolio-thumbnail__overlay" aria-hidden="true"><span class="portfolio-thumbnail__icon material-symbols-outlined" data-icon="link">link</span><span class="portfolio-thumbnail__label">Visit website</span></span>
+</a>
 </div>
 <div class="flex flex-wrap gap-2 mb-4">
 <span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">WordPress</span>
@@ -86,6 +101,21 @@ get_header();
 </div>
 <h3 class="text-3xl font-bold tracking-tight mb-4 group-hover:text-primary transition-colors">IAAFL</h3>
 <p class="text-on-surface-variant mb-6 max-w-md">Personal blog website built with WordPress, the OceanWP theme, and Elementor Pro. The site supports a clean blog listing experience, readable article detail pages, visitor commenting, search functionality, and simple content publishing workflows for ongoing updates.</p>
+</div>
+<div class="project-card group mt-12 md:mt-24">
+<div class="bg-surface-container-highest rounded-xl overflow-hidden aspect-[16/10] mb-8 transition-all duration-500 scale-100 group-hover:scale-[1.01] shadow-none">
+<a class="portfolio-thumbnail" href="http://inunent.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Inunent website">
+<img alt="Inunent website homepage screenshot" class="w-full h-full object-cover" src="<?php echo esc_url( get_template_directory_uri() . '/images/inunent-homepage.png' ); ?>"/>
+<span class="portfolio-thumbnail__overlay" aria-hidden="true"><span class="portfolio-thumbnail__icon material-symbols-outlined" data-icon="link">link</span><span class="portfolio-thumbnail__label">Visit website</span></span>
+</a>
+</div>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">WordPress</span>
+<span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">Elementor Pro</span>
+<span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">Finovate Theme</span>
+</div>
+<h3 class="text-3xl font-bold tracking-tight mb-4 group-hover:text-primary transition-colors">Inunent</h3>
+<p class="text-on-surface-variant mb-6 max-w-md">WordPress website built with the Finovate theme and Elementor Pro for an enterprise technology company. It presents Inunent's services across digital product design, application engineering, cloud platforms, and data and AI, with clear paths to explore its products and get in touch.</p>
 </div>
 </div>
 </section>
