@@ -87,6 +87,18 @@ get_header();
 <h3 class="text-3xl font-bold tracking-tight mb-4 group-hover:text-primary transition-colors">IAAFL</h3>
 <p class="text-on-surface-variant mb-6 max-w-md">Personal blog website built with WordPress, the OceanWP theme, and Elementor Pro. The site supports a clean blog listing experience, readable article detail pages, visitor commenting, search functionality, and simple content publishing workflows for ongoing updates.</p>
 </div>
+<div class="project-card group mt-12 md:mt-24">
+<div class="bg-surface-container-highest rounded-xl overflow-hidden aspect-[16/10] mb-8 transition-all duration-500 scale-100 group-hover:scale-[1.01] shadow-none">
+<img alt="Inunent website homepage screenshot" class="w-full h-full object-cover" src="<?php echo esc_url( get_template_directory_uri() . '/images/inunent-homepage.png' ); ?>"/>
+</div>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">WordPress</span>
+<span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">Elementor Pro</span>
+<span class="bg-surface-container-high px-3 py-1 text-[10px] uppercase tracking-widest font-bold text-on-surface-variant rounded-sm">Finovate Theme</span>
+</div>
+<h3 class="text-3xl font-bold tracking-tight mb-4 group-hover:text-primary transition-colors">Inunent</h3>
+<p class="text-on-surface-variant mb-6 max-w-md">WordPress website built with the Finovate theme and Elementor Pro for an enterprise technology company. It presents Inunent's services across digital product design, application engineering, cloud platforms, and data and AI, with clear paths to explore its products and get in touch.</p>
+</div>
 </div>
 </section>
 <section class="bg-inverse-surface text-on-tertiary-container mt-32 py-24 px-8 overflow-hidden relative">
