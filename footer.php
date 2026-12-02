@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 max-w-[1440px] mx-auto">
 		<div class="lg:col-span-1">
 			<span class="brand-logo__text mb-6"><span class="brand-logo__name text-white">Swayam</span><span class="brand-logo__surname">Tejwani</span></span>
-			<p class="text-zinc-400 text-body-sm max-w-xs">High-performance WordPress development with precision and transparency. 12+ years of architectural excellence.</p>
+			<p class="text-zinc-400 text-body-sm max-w-xs">High-performance WordPress development with precision and transparency. 13+ years of architectural excellence.</p>
 		</div>
 		<div>
 			<h4 class="text-white text-label-md uppercase mb-6 opacity-40">Hire me on</h4>
